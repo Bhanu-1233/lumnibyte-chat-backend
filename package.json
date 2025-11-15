@@ -1,0 +1,14 @@
+{
+  "name": "lumibyte-chat-backend",
+  "version": "1.0.0",
+  "description": "Mock API server for the Lumibyte Simplified Chat Application",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
